@@ -6,3 +6,5 @@ Here is the introduction
 | --- | --- |
 | Linux OS | 8GB RAM |
 | Col content 2 | Col content 2 |
+
+# Adding image
