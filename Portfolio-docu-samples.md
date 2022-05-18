@@ -8,3 +8,14 @@ Here is the introduction
 | Col content 2 | Col content 2 |
 
 # Adding image
+![image](https://cdn.pixabay.com/photo/2022/05/08/18/13/cat-7182671_960_720.jpg)
+
+Another way:
+1. Go to the image
+2. Upload the image and commit the image
+3. Copy the URL to the image
+4. Go to the wiki
+5. Edit the page
+6. Insert URL reference
+
+ 
